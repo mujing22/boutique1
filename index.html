@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RM Shopping | Commandes Personnalisées & Groupe Exclusif</title>
+    <meta name="description" content="RM Shopping vous permet de commander des articles exclusifs sur demande. Rejoignez notre groupe WhatsApp pour des arrivages quotidiens et commandez vos produits préférés, même ceux que vous ne trouvez pas ailleurs.">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="./dist/output.css">
+    
+    <!-- AJOUT : Google Fonts pour une police élégante de Boutique / Mariage -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Script Tailwind avec configuration de la police personnalisée -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        // 'sans' reste moderne et lisible pour les textes de paragraphe
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        // 'elegant' sera utilisé pour le grand titre Hero et le luxe
+                        elegant: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased">
+
+    <!-- BANDEAU D'URGENCE DE RECRUTEMENT WHATSAPP -->
+    <div class="bg-green-600 text-white text-center py-2.5 px-4 text-xs sm:text-sm font-medium sticky top-0 z-50 shadow-md">
+        <span class="flex items-center justify-center gap-2 flex-wrap">
+            <span class="flex h-2 w-2 relative">
+                <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-300 opacity-75"></span>
+                <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-400"></span>
+            </span>
+            Déjà +200 membres ! Intègre le groupe WhatsApp pour les arrivages flash :
+            <a href="#" id="top-bar-group-btn" target="_blank" class="underline hover:text-emerald-200 font-bold inline-flex items-center gap-1">
+                Rejoindre le canal VIP <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+            </a>
+        </span>
+    </div>
+
+    <!-- Header / Navbar -->
+    <header class="sticky top-9.5 sm:top-11 z-40 bg-white/80 backdrop-blur-md border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+            <div class="flex items-center gap-2">
+                <!-- Nom de la marque avec la police élégante -->
+                <span class="text-xl sm:text-2xl font-black tracking-widest font-elegant text-indigo-600">RM SHOPPING</span>
+            </div>
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600">
+                <a href="#catalogue" class="hover:text-indigo-600 transition">Le Catalogue</a>
+                <a href="#commande-speciale" class="hover:text-indigo-600 transition text-rose-600 font-semibold">Commande Spéciale</a>
+            </nav>
+            <div>
+                <a href="#" id="nav-group-btn" target="_blank" class="bg-emerald-600 text-white px-3 py-2 sm:px-4 sm:py-2 rounded-full text-xs sm:text-sm font-medium hover:bg-emerald-700 transition inline-flex items-center gap-1.5 shadow-sm">
+                    <i data-lucide="users" class="w-4 h-4"></i> Groupe Privé
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative bg-white py-12 lg:py-24 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-10 lg:gap-12 items-center">
+            <div class="space-y-6 z-10 text-center lg:text-left">
+                <span class="inline-flex items-center gap-1.5 py-1.5 px-3 rounded-full text-xs font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200 mx-auto lg:mx-0">
+                    <i data-lucide="circle-dot" class="w-3.5 h-3.5 fill-emerald-500 text-emerald-500"></i> Groupe WhatsApp Ouvert
+                </span>
+                <!-- CHANGEMENT DE POLICE ICI : font-elegant ajouté + style italique raffiné -->
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-normal font-elegant text-slate-900 tracking-tight leading-tight">
+                    Trouvez l'introuvable. <br class="hidden sm:inline"><span class="text-indigo-600 italic font-medium">Commandez tout ce que vous voulez.</span>
+                </h1>
+                <p class="text-base sm:text-lg text-slate-600 max-w-xl mx-auto lg:mx-0">
+                    RM Shopping donne vie à vos envies. Achetez parmi notre sélection exclusive ou <strong class="text-slate-900 font-semibold">envoyez-nous la photo du produit de votre choix</strong> trouvé sur le net pour le faire importer.
+                </p>
+                <div class="flex flex-col sm:flex-row justify-center lg:justify-start gap-4 pt-2">
+                    <a href="#" id="hero-group-btn" target="_blank" class="inline-flex justify-center items-center gap-2 bg-emerald-600 text-white px-6 py-3.5 rounded-xl font-bold shadow-lg shadow-emerald-200 hover:bg-emerald-700 transition text-sm sm:text-base">
+                        <i data-lucide="message-square-plus" class="w-5 h-5"></i> Intégrer le Groupe WhatsApp
+                    </a>
+                    <a href="#commande-speciale" class="inline-flex justify-center items-center gap-2 bg-rose-50 text-red-700 border border-rose-200 px-6 py-3.5 rounded-xl font-bold hover:bg-rose-100 transition text-sm sm:text-base">
+                        Commande spéciale photo
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Visuel Responsive avec de vraies images de mode -->
+            <div class="relative h-80 sm:h-112.5 flex items-center justify-center mt-6 lg:mt-0">
+                <div class="absolute inset-0 bg-linear-to-tr from-emerald-100 to-indigo-50 rounded-3xl -rotate-2 scale-105"></div>
+                <div class="relative w-full h-full bg-slate-900 rounded-2xl shadow-2xl overflow-hidden flex flex-col justify-between p-6 sm:p-8 text-white">
+                    <div class="absolute inset-0 bg-cover bg-center opacity-60 mix-blend-overlay" style="background-image: url('https://images.unsplash.com/photo-1483985988355-763728e1935b?q=80&w=800&auto=format&fit=crop');"></div>
+                    <div class="absolute inset-0 bg-linear-to-t from-slate-950 via-slate-900/20 to-transparent"></div>
+                    
+                    <div class="relative z-10 flex justify-between items-start">
+                        <span class="bg-emerald-500 text-white text-[10px] sm:text-xs px-3 py-1 rounded-full font-black tracking-wider">ARRIVAGES QUOTIDIENS</span>
+                    </div>
+                    <div class="relative z-10 space-y-1 sm:space-y-2">
+                        <h3 class="text-xl sm:text-2xl font-bold font-elegant">Tendances en Temps Réel</h3>
+                        <p class="text-xs sm:text-sm text-slate-300 max-w-sm">Le catalogue web montre des exemples, mais notre communauté WhatsApp reçoit des dizaines de pépites exclusives par jour.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION COMMANDE SPÉCIALE -->
+    <section id="commande-speciale" class="py-16 bg-gradient-to-br from-indigo-950 to-slate-900 text-white relative">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6 sm:space-y-8 relative z-10">
+            <div class="inline-flex items-center gap-1.5 py-1 px-3 rounded-full text-xs font-semibold bg-rose-500/20 text-rose-300 border border-rose-500/30">
+                <i data-lucide="sparkles" class="w-3.5 h-3.5"></i> Service Sur-Mesure 100% Libre
+            </div>
+            <h2 class="text-2xl sm:text-4xl font-normal font-elegant tracking-tight">Tu as vu un produit ailleurs sur le net ?</h2>
+            <p class="text-slate-300 text-base sm:text-lg max-w-2xl mx-auto leading-relaxed">
+                Robe de star, baskets introuvables, sacs de marque... Si l'article que tu cherches n'est pas sur notre site, pas de panique ! Prends une simple capture d'écran et envoie-nous là.
+            </p>
+            
+            <div class="bg-white/5 backdrop-blur-md p-6 sm:p-8 rounded-2xl border border-white/10 max-w-xl mx-auto text-left space-y-4 shadow-2xl">
+                <h3 class="font-bold text-lg sm:text-xl text-rose-400 flex items-center gap-2">
+                    <i data-lucide="help-circle" class="w-5 h-5"></i> Comment ça marche ?
+                </h3>
+                <ul class="space-y-3 text-xs sm:text-sm text-slate-300">
+                    <li class="flex gap-3"><i data-lucide="check" class="text-emerald-400 shrink-0 w-5 h-5"></i> Enregistre la photo ou copie le lien de l'objet voulu.</li>
+                    <li class="flex gap-3"><i data-lucide="check" class="text-emerald-400 shrink-0 w-5 h-5"></i> Clique sur le bouton rose ci-dessous.</li>
+                    <li class="flex gap-3"><i data-lucide="check" class="text-emerald-400 shrink-0 w-5 h-5"></i> Envoie l'image dans notre discussion WhatsApp privée.</li>
+                </ul>
+                <div class="pt-2">
+                    <a href="#" id="special-order-btn" target="_blank" class="w-full inline-flex items-center justify-center gap-2.5 bg-rose-600 text-white py-3.5 rounded-xl font-bold hover:bg-rose-700 transition shadow-lg shadow-rose-950/50 text-sm sm:text-base">
+                        <i data-lucide="image" class="w-5 h-5"></i> Envoyer ma photo sur WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Catalogue avec de vraies photos -->
+    <section id="catalogue" class="py-16 sm:py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10 sm:mb-12">
+                <div class="space-y-2 text-center md:text-left">
+                    <h2 class="text-2xl sm:text-3xl font-bold font-elegant text-slate-900 tracking-tight">Exemples de commandes récentes</h2>
+                    <p class="text-sm sm:text-base text-slate-600">Aperçu des articles tendances commandés par nos clientes ce mois-ci.</p>
+                </div>
+                
+                <!-- Filtres tactiles responsives -->
+                <div class="flex flex-wrap justify-center md:justify-end gap-2 text-xs sm:text-sm" id="filter-buttons">
+                    <button data-filter="all" class="filter-btn px-4 py-2 rounded-full bg-indigo-600 text-white font-medium transition">Tout</button>
+                    <button data-filter="vetements" class="filter-btn px-4 py-2 rounded-full bg-slate-100 text-slate-600 hover:bg-slate-200 font-medium transition">Vêtements</button>
+                    <button data-filter="chaussures" class="filter-btn px-4 py-2 rounded-full bg-slate-100 text-slate-600 hover:bg-slate-200 font-medium transition">Chaussures</button>
+                    <button data-filter="accessoires" class="filter-btn px-4 py-2 rounded-full bg-slate-100 text-slate-600 hover:bg-slate-200 font-medium transition">Accessoires</button>
+                </div>
+            </div>
+
+            <!-- Grille des Produits -->
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8" id="products-grid">
+                <!-- Rempli par JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Section d'adhésion finale au Groupe WhatsApp -->
+    <section class="py-16 bg-slate-50 border-t border-slate-100">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6">
+            <div class="w-14 h-14 bg-emerald-100 rounded-2xl flex items-center justify-center text-emerald-600 mx-auto">
+                <i data-lucide="messages-square" class="w-7 h-7"></i>
+            </div>
+            <h2 class="text-2xl sm:text-3xl font-bold font-elegant text-slate-900">Le catalogue change, le groupe reste actif !</h2>
+            <p class="text-sm sm:text-base text-slate-600 max-w-xl mx-auto">
+                Ne te contente pas de cette page. Notre communauté WhatsApp reçoit chaque jour des dizaines de vêtements, sacs et accessoires exclusifs introuvables sur les marchés locaux.
+            </p>
+            <div class="pt-2">
+                <a href="#" id="footer-group-btn" target="_blank" class="inline-flex items-center gap-3 bg-emerald-600 text-white px-6 py-3.5 sm:px-8 sm:py-4 rounded-xl font-bold shadow-xl shadow-emerald-100 hover:bg-emerald-700 transition text-sm sm:text-base">
+                    Accéder au Groupe WhatsApp Privé
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-950 text-slate-500 text-xs sm:text-sm py-8 border-t border-slate-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p>&copy; 2026 RM Shopping. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript Logic -->
+    <script>
+        // Init Lucide Icons
+        lucide.createIcons();
+
+        // CONFIGURATION DES LIENS WHATSAPP
+        const WHATSAPP_NUMBER = "243000000000"; // Remplacer par le numéro de la cliente
+        const WHATSAPP_GROUP_LINK = "https://chat.whatsapp.com/ExempleLienDuGroupe"; // Remplacer par le vrai lien du groupe
+
+        // Injection automatique du lien du groupe à tous les boutons dédiés
+        document.getElementById('top-bar-group-btn').href = WHATSAPP_GROUP_LINK;
+        document.getElementById('nav-group-btn').href = WHATSAPP_GROUP_LINK;
+        document.getElementById('hero-group-btn').href = WHATSAPP_GROUP_LINK;
+        document.getElementById('footer-group-btn').href = WHATSAPP_GROUP_LINK;
+
+        // Configuration dynamique du bouton de commande libre
+        const specialOrderMsg = encodeURIComponent("Bonjour RM Shopping ! J'ai vu un produit sur le net qui n'est pas sur votre site internet et je souhaite effectuer une commande spéciale. Je vous transmets sa photo/capture juste après ce message...");
+        document.getElementById('special-order-btn').href = `https://wa.me/${WHATSAPP_NUMBER}?text=${specialOrderMsg}`;
+
+        // Catalogue mis à jour avec de VRAIES photos professionnelles Unsplash (Mode & Tendances)
+        const products = [
+            { id: 1, name: "Robe Blazer Coupe Cintrée", category: "vetements", price: "55 $", desc: "Modèle chic d'importation, disponible en plusieurs tailles.", img: "https://images.unsplash.com/photo-1595777457583-95e059d581b8?q=80&w=600&auto=format&fit=crop" },
+            { id: 2, name: "Sneakers Retro Edition", category: "chaussures", price: "80 $", desc: "Finitions soignées, parfaites pour le style streetwear quotidien.", img: "https://images.unsplash.com/photo-1549298916-b41d501d3772?q=80&w=600&auto=format&fit=crop" },
+            { id: 3, name: "Sac Pochette Matelassé", category: "accessoires", price: "45 $", desc: "Chaîne dorée amovible, disponible en noir, blanc et nude.", img: "https://images.unsplash.com/photo-1584917865442-de89df76afd3?q=80&w=600&auto=format&fit=crop" },
+            { id: 4, name: "Ensemble Tailleur Moderne", category: "vetements", price: "95 $", desc: "Idéal pour le travail ou les soirées formelles.", img: "https://images.unsplash.com/photo-1544441893-675973e31985?q=80&w=600&auto=format&fit=crop" },
+            { id: 5, name: "Talons Escarpins Suédine", category: "chaussures", price: "65 $", desc: "Confortables et élégants, hauteur de talon de 8cm.", img: "https://images.unsplash.com/photo-1535043934128-cf0b28d52f95?q=80&w=600&auto=format&fit=crop" },
+            { id: 6, name: "Lunettes de Soleil Vintage", category: "accessoires", price: "25 $", desc: "Protection UV400 avec étui rigide inclus.", img: "https://images.unsplash.com/photo-1511499767150-a48a237f0083?q=80&w=600&auto=format&fit=crop" }
+        ];
+
+        const grid = document.getElementById('products-grid');
+        const filterButtons = document.querySelectorAll('.filter-btn');
+
+        function displayProducts(filteredProducts) {
+            grid.innerHTML = '';
+            
+            if (filteredProducts.length === 0) {
+                grid.innerHTML = `<p class="col-span-full text-center text-slate-400 py-12">Aucun article dans cette catégorie.</p>`;
+                return;
+            }
+
+            filteredProducts.forEach(product => {
+                const message = encodeURIComponent(`Bonjour RM Shopping, je souhaite commander l'article du catalogue suivant :\n- Produit : ${product.name}\n- Prix : ${product.price}`);
+                const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${message}`;
+
+                const card = document.createElement('div');
+                card.className = "bg-white rounded-2xl overflow-hidden border border-slate-100 shadow-sm hover:shadow-lg transition-all duration-300 flex flex-col justify-between group";
+                card.innerHTML = `
+                    <div>
+                        <!-- Image Container avec vraie photo -->
+                        <div class="h-64 bg-slate-100 relative overflow-hidden">
+                            <img src="${product.img}" alt="${product.name}" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                            <span class="absolute top-3 right-3 bg-slate-900/80 backdrop-blur-sm text-white text-[10px] font-bold px-2.5 py-1 rounded-md tracking-wider uppercase">Sur commande</span>
+                        </div>
+                        <!-- Descriptif -->
+                        <div class="p-5 space-y-2">
+                            <div class="flex items-center justify-between">
+                                <span class="text-[11px] font-bold text-indigo-600 uppercase tracking-wider">${product.category}</span>
+                                <span class="text-lg font-black text-slate-950">${product.price}</span>
+                            </div>
+                            <!-- Utilisation de la police élégante sur les noms de produits du catalogue -->
+                            <h3 class="text-lg font-bold font-elegant text-slate-900 leading-snug">${product.name}</h3>
+                            <p class="text-xs sm:text-sm text-slate-500 line-clamp-2">${product.desc}</p>
+                        </div>
+                    </div>
+                    <!-- Actions -->
+                    <div class="p-5 pt-0">
+                        <a href="${whatsappUrl}" target="_blank" class="w-full inline-flex items-center justify-center gap-2 bg-slate-900 text-white py-2.5 rounded-xl text-sm font-semibold hover:bg-indigo-600 transition duration-300">
+                            <i data-lucide="message-circle" class="w-4 h-4"></i> Commander cet article
+                        </a>
+                    </div>
+                `;
+                grid.appendChild(card);
+            });
+            lucide.createIcons();
+        }
+
+        // Système de Filtrage
+        filterButtons.forEach(button => {
+            button.addEventListener('click', (e) => {
+                filterButtons.forEach(btn => btn.className = "filter-btn px-4 py-2 rounded-full bg-slate-100 text-slate-600 hover:bg-slate-200 font-medium transition");
+                e.currentTarget.className = "filter-btn px-4 py-2 rounded-full bg-indigo-600 text-white font-medium transition";
+                
+                const filterValue = e.currentTarget.getAttribute('data-filter');
+                if(filterValue === 'all') displayProducts(products);
+                else displayProducts(products.filter(p => p.category === filterValue));
+            });
+        });
+
+        // Premier affichage
+        displayProducts(products);
+    </script>
+</body>
+</html>
